@@ -1,5 +1,5 @@
 wolfSSH supports the following RFCs:
-* [RFC 4250](https://tools.ietf.org/html/rfc4250) –The Secure Shell (SSH) Protocol Assigned Numbers
+* [RFC 4250](https://tools.ietf.org/html/rfc4250) – The Secure Shell (SSH) Protocol Assigned Numbers
 * [RFC 4251](https://tools.ietf.org/html/rfc4251) – The Secure Shell (SSH) Protocol Architecture
 * [RFC 4252](https://tools.ietf.org/html/rfc4252) – The Secure Shell (SSH) Authentication Protocol
 * [RFC 4253](https://tools.ietf.org/html/rfc4253) – The Secure Shell (SSH) Transport Layer Protocol
